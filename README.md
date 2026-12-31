@@ -2,7 +2,7 @@
 Bank of Canada yield curve and macro indicator monitor built with Python.
 # Bank of Canada Macro & Yield Curve Monitor
 
-**Live Interactive Dashboard:** [Paste your Streamlit URL here]
+**Live Interactive Dashboard:** https://boc-macro-yield-monitor-sagspgzzow3tav4yrmuj4t.streamlit.app/
 
 ## Overview
 An automated financial and macroeconomic data pipeline that ingests daily Government of Canada benchmark bond yields and USD/CAD exchange rates from the Bank of Canada Valet API, computes yield-curve inversion regimes and rolling rate-FX correlations, and visualizes them in an interactive web application.
